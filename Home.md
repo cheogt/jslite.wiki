@@ -1,10 +1,12 @@
 <h1>jslite</h1>
 
-An ¡small weight! library, a way to create web sites without HTML.
+A very <b>light weight</b>! library, a way to create web sites without HTML.
 
 Javascript Library to:
 - Use javascript native selector and apply methods to the results.
 - Create HTML using only DOM, with access to custom methods(programmer can create new ones).
 - Very intuitive coding, almost HTML coding.
+- It wont force you to change your style of coding to a new view || filosofy || paradigm, it's what you already know. So the learning process it's almost none.
+- Helps with some annoying situations such as: handling paths in the project, use and REUSE of events(without listeners), applying methods to each on the result of a selector query.
 
-For modern browsers only, no tones of code to make it compatible, makes it lighter than other similar libs.
+For modern browsers only, no tones of code to make it compatible, makes it significantly lighter than other similar libs.
