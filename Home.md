@@ -1,4 +1,4 @@
-jslite
+<h1>jslite</h1>
 
 An ¡small weight! library, a way to create web sites without HTML.
 
