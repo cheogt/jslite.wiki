@@ -10,7 +10,7 @@ Javascript Library to:
 - Create HTML using only DOM, with access to custom methods <dfn>(programmer can create new ones)</dfn>.
 - Very intuitive coding, almost HTML coding.
 - It wont force you to change your style of coding to a new view || filosofy || paradigm, it's what you already know. So the learning process it's almost none.
-- Handle CSS from Javascript, switch themes live, create javascript addons/plugins with their own CSS in the same file.
+- Handle CSS from Javascript, switch themes live, create javascript addons/plugins with their own CSS in the same file, you can also use replaceable variables(such as colors...) in the CSS(very usefull).
 - Helps with some annoying situations such as: handling paths in the project, use and REUSE of events(without listeners), applying methods to each on the result of a selector query.
 
 For modern browsers only, no tones of code to make it compatible, makes it significantly lighter than other similar libs.
